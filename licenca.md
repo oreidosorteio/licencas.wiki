@@ -1,3 +1,3 @@
 [{ "nome": "luiz", "email": "luizotavio99@outlook.com", "license":"=UDZ1MjZhNjMmVmNyE2Y4U2M2IWY4QGMhV2MiVjZ1EjM"}, 
-{ "nome": "Owner Victor", "email": "victor.o.barbosa@outlook.com", "license":"=EmMmdTZhVmZyITZwEDZmJWMxADO1YGZ0QzYhNWMyUmN"}]
+{ "nome": "Owner Victor", "email": "victor.o.barbosa@outlook.com", "license":"=AzM1kDM0IGOzcTOkZTY4IDZilzMmNWOyMzN1UmN1QmY"}]
 
