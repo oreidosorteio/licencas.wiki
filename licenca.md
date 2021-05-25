@@ -2,5 +2,5 @@
 { "nome": "OReidoSorteio", "email": "victor.o.barbosa@outlook.com", "license":"=AzM1kDM0IGOzcTOkZTY4IDZilzMmNWOyMzN1UmN1QmY"},
 { "nome": "Carol", "email": "promocarolp@gmail.com", "license":"=MTOykzY0UDO0QjNlljZ2UWM0QDNwUWZzUDN0UTY2UTO"},
 { "nome": "Victor Note", "email": "victor.o.barbosa@outlook.com", "license":"=gDM4gTZmFmZmdTO1QmNkZTYyYTOkFmZxkjMjFWYidDM"},
-{ "nome": "Jhennifer", "email": "jhennifersandy@gmail.com", "license":"="}]
+{ "nome": "Jhennifer", "email": "jhennifersandy@gmail.com", "license":"=cTOmR2MwADNjJjZkF2Y2QWNwkTN5YzY1EDN1ETZwMTM"}]
 
