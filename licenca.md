@@ -3,5 +3,6 @@
 { "nome": "Carol", "email": "promocarolp@gmail.com", "license":"=MTOykzY0UDO0QjNlljZ2UWM0QDNwUWZzUDN0UTY2UTO"},
 { "nome": "Victor Note", "email": "victor.o.barbosa@outlook.com", "license":"=gDM4gTZmFmZmdTO1QmNkZTYyYTOkFmZxkjMjFWYidDM"},
 { "nome": "Jhennifer", "email": "jhennifersandy@gmail.com", "license":"=cTOmR2MwADNjJjZkF2Y2QWNwkTN5YzY1EDN1ETZwMTM"},
-{ "nome": "Evandro", "email": "evandrosamp514@gmail.com", "license":"=gTOwgTOiRTM1gzY3cDM1EjNkR2YkFDZ4cTOwETO2cjY"}]
+{ "nome": "Evandro", "email": "evandrosamp514@gmail.com", "license":"=gTOwgTOiRTM1gzY3cDM1EjNkR2YkFDZ4cTOwETO2cjY"},
+{ "nome": "ekbraid", "email": "victor.o.barbosa@outlook.com", "license":"=UGZ3ITO5EGNmZmNjR2YzQTZ0QTNwImYkVmNhBjMhVGO"}]
 
